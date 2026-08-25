@@ -1,0 +1,390 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #ffdde1,
+        #ee9ca7
+    );
+
+    color: #333;
+
+    min-height: 100vh;
+
+    transition: 0.5s;
+}
+
+
+/* CABEÇALHO */
+
+header {
+
+    text-align: center;
+
+    padding: 70px 20px 40px;
+
+}
+
+
+header h1 {
+
+    font-size: 42px;
+
+    color: #c9184a;
+
+    margin: 15px 0;
+
+}
+
+
+header p {
+
+    font-size: 18px;
+
+    max-width: 800px;
+
+    margin: auto;
+
+    line-height: 1.6;
+
+}
+
+
+/* CORAÇÃO */
+
+.coracao-grande {
+
+    font-size: 55px;
+
+    animation: pulsar 1.5s infinite;
+
+}
+
+
+@keyframes pulsar {
+
+    0% {
+
+        transform: scale(1);
+
+    }
+
+    50% {
+
+        transform: scale(1.09);
+
+    }
+
+    100% {
+
+        transform: scale(1);
+
+    }
+
+}
+
+
+/* CARTÕES */
+
+.card {
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.9
+    );
+
+    max-width: 750px;
+
+    margin: 30px auto;
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 30px
+        rgba(0, 0, 0, 0.15);
+
+    text-align: center;
+
+}
+
+
+.card h2 {
+
+    color: #c9184a;
+
+    margin-bottom: 20px;
+
+}
+
+
+.card p {
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* BOTÃO */
+
+.botao-amor {
+
+    background: linear-gradient(
+        135deg,
+        #ff4d6d,
+        #c9184a
+    );
+
+    color: white;
+
+    border: none;
+
+    padding: 14px 28px;
+
+    border-radius: 30px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 15px
+        rgba(201, 24, 74, 0.4);
+
+    transition: 0.3s;
+
+}
+
+
+.botao-amor:hover {
+
+    transform: scale(1.08);
+
+    box-shadow:
+        0 8px 25px
+        rgba(201, 24, 74, 0.6);
+
+}
+
+
+/* MENSAGEM */
+
+#mensagem {
+
+    display: none;
+
+    margin-top: 25px;
+
+    padding: 20px;
+
+    background: #ffe5ec;
+
+    border-radius: 15px;
+
+    color: #c9184a;
+
+}
+
+
+/* CONTADOR */
+
+#contador {
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    color: #c9184a;
+
+}
+
+
+/* BOTÃO DE TEMA */
+
+#tema {
+
+    position: fixed;
+
+    top: 20px;
+
+    right: 20px;
+
+    border: none;
+
+    background: white;
+
+    width: 45px;
+
+    height: 45px;
+
+    border-radius: 50%;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    z-index: 10;
+
+}
+
+
+/* MODO ESCURO */
+
+body.escuro {
+
+    background: linear-gradient(
+        135deg,
+        #1a0b10,
+        #3a1422
+    );
+
+    color: white;
+
+}
+
+
+body.escuro .card {
+
+    background:
+        rgba(40, 20, 30, 0.95);
+
+}
+
+
+body.escuro .card p {
+
+    color: #eee;
+
+}
+
+
+body.escuro header h1 {
+
+    color: #ff8fa3;
+
+}
+
+
+body.escuro #contador {
+
+    color: #ff8fa3;
+
+}
+
+
+/* CORAÇÕES FLUTUANTES */
+
+.coracao-flutuante {
+
+    position: fixed;
+
+    bottom: -30px;
+
+    font-size: 20px;
+
+    pointer-events: none;
+
+    animation:
+        subir 5s linear forwards;
+
+    z-index: 0;
+
+}
+
+
+@keyframes subir {
+
+    from {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity: 1;
+
+    }
+
+    to {
+
+        transform:
+            translateY(-100vh)
+            rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+/* FINAL */
+
+.final {
+
+    text-align: center;
+
+    padding: 70px 20px;
+
+}
+
+
+.final h2 {
+
+    color: #c9184a;
+
+    font-size: 35px;
+
+    margin: 20px;
+
+}
+
+
+body.escuro .final h2 {
+
+    color: #ff8fa3;
+
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    header h1 {
+
+        font-size: 30px;
+
+    }
+
+
+    .card {
+
+        margin: 20px 15px;
+
+        padding: 25px;
+
+    }
+
+
+    .coracao-grande {
+
+        font-size: 40px;
+
+    }
+
+}
