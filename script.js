@@ -126,3 +126,21 @@ setInterval(
     criarCoracao,
     1000
 );
+
+function mostrarfotos() {
+
+    const fotos = document.getElementById("fotos");
+    const botao = document.getElementById("botao-fotos");
+
+    if (fotos.style.display === "none") {
+
+        fotos.style.display = "block";
+        botao.innerHTML = "💕 Esconder momentos";
+
+    } else {
+
+        fotos.style.display = "none";
+        botao.innerHTML = "📸 Nossos momentos";
+
+    }
+}

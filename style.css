@@ -388,3 +388,86 @@ body.escuro .final h2 {
     }
 
 }
+
+.galeria {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+.galeria img {
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.2);
+
+    transition: 0.3s;
+
+    cursor: pointer;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+.botao-fotos {
+
+    background: linear-gradient(
+        135deg,
+        #ff758f,
+        #c9184a
+    );
+
+    color: white;
+
+    border: none;
+
+    padding: 14px 28px;
+
+    border-radius: 30px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 15px rgba(201, 24, 74, 0.4);
+
+    transition: 0.3s;
+
+}
+
+.botao-fotos:hover {
+
+    transform: scale(1.08);
+
+    box-shadow:
+        0 8px 25px rgba(201, 24, 74, 0.6);
+
+}
+
+@media (max-width: 600px) {
+
+    .galeria {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+#fotos {
+    display: none;
+}
